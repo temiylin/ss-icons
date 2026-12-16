@@ -137,4 +137,5 @@ export const labels = {
   'chevrons-right': '双右箭头',
   'caret-up': '向上三角',
   'shield-check': '安全校验',
+  'menu': '菜单',
 }
