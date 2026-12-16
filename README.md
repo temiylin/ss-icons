@@ -12,6 +12,16 @@
 
 更新 package.json 版本，运行测试和构建。发布时推送对应 `v` 标签，在私有 Release 附上 `dist` 中的三个文件。助手项目从指定版本获取 `ss-icons.generated.ts`，替换 `src/shared/ss-ui/ss-icons.generated.ts` 后在助手运行 `node scripts/check-ss-icons.mjs`、`pnpm type-check` 和 `pnpm build:mp-weixin`。快照应与消费端组件一起保存，构建无需联网或依赖相邻仓库。回退时恢复上一个版本的快照并重跑检查。
 
+## 多端协作与 PR 规范
+
+各端（POS、商家助手、会员端、商家后台）共用的图标统一在本仓库维护。提交 PR 前请遵守以下约定：
+
+- **先查再补**：先在[在线预览](https://temiylin.github.io/ss-icons/)搜索是否已有可用图标，避免重复建设。
+- **缺项与语义修正均可提 PR**：如缺失跨端通用图标，或发现原有图标的图形与名称/业务语义不符、需要修正或拆出新图标时，均可直接提交 PR。
+- **保持向后兼容**：涉及已有图标改名或语义拆分时，需在 `aliases.json` 保留旧名称指向，避免影响已上线端。
+- **各端独有图形留在本端**：如 POS 端读卡/扫码动效插画等大尺寸硬件交互图或纯 CSS 装饰图形，不放进本库，由各端本地维护。
+- **PR 自检**：按「维护和升级」中的 SVG 规范制作并补全 `preview/labels.mjs` 中文名称，本地运行 `npm test` 与 `npm run build` 通过后再提交；合入 `main` 后会自动触发 GitHub Pages 更新在线预览页。
+
 ## 来源
 
 0.1.0 从 TradeCore 商家助手 ss-icon.vue 提取 72 个已有图形，新增 download、send、trash、refresh。现有图形沿用原项目的使用范围，未逐个核实上游许可。仅供内部使用。
