@@ -1,5 +1,7 @@
 # SS Icons
 
+在线预览：<https://temiylin.github.io/ss-icons/>
+
 跨端图标源。`icons/<分类>/<名称>.svg` 是各图标单色版本的唯一维护位置，`originals/<名称>.svg` 可选存放同名图标的原色版本，`aliases.json` 存放指向正式名称的历史别名。应用保留渲染逻辑、图片路径解析及其自有字体映射。
 
 使用 Node 20 或以上运行 `npm test` 和 `npm run build`，无需安装依赖。打开 `dist/index.html` 可以按中文分类浏览，离线搜索中英文名称或别名。点击卡片复制正式英文 `name`，例如 `printer`。悬停或键盘聚焦卡片后，可分别复制 SVG 源码和名称。触屏上直接显示两个按钮。`dist/registry.json` 提供版本、图形、分类及别名。`dist/ss-icons.generated.ts` 是适合 uni-app 静态导入的离线快照。
