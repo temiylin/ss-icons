@@ -1,9 +1,17 @@
 {
   "name": "@temiylin/ss-icons",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
-  "scripts": { "build": "node scripts/build.mjs", "test": "node --test scripts/library.test.mjs" },
-  "exports": { ".": "./dist/registry.json", "./icons/*": "./icons/*" }
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/library.test.mjs"
+  },
+  "exports": {
+    ".": "./dist/registry.json",
+    "./icons/*": "./icons/*"
+  }
 }
