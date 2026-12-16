@@ -16,6 +16,10 @@
 
 0.1.0 从 TradeCore 商家助手 ss-icon.vue 提取 72 个已有图形，新增 download、send、trash、refresh。现有图形沿用原项目的使用范围，未逐个核实上游许可。仅供内部使用。
 
+## 0.4.0 POS 端跨端通用图标补齐
+
+对照 POS 端图标总览补齐 16 个多端通用图标：后台服务 `server`、有线网络 `ethernet`、移动网络 `cellular`、网络断开 `wifi-off`、语音播报 `volume`、退格 `backspace`、全屏 `fullscreen`、自定义金额 `custom-amount`、方向箭头 `move-left` / `move-right` / `move-up` / `move-down`、双箭头 `chevrons-left` / `chevrons-right`、向上三角 `caret-up` 与安全校验 `shield-check`。
+
 ## 0.3.0 常见设备和操作图标
 
 新增通知、无线网络、键盘、上一页/下一页、人民币、扫码支付、会员卡及收银终端图标。刷新、打印、时钟、扫码和设置图标在前一版本中已存在。助手的地磅图标业务调用统一使用 `platform-scale`，旧名称只保留别名兼容。
